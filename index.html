@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashmit Bhardwaj | High-Tech Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#0b0f19',
+                        cardBg: '#111827',
+                        neonBlue: '#3b82f6',
+                        neonCyan: '#06b6d4',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-darkBg text-gray-100 font-sans antialiased selection:bg-cyan-500 selection:text-black">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-darkBg/80 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Ashmit</a>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-gray-300">
+                <a href="#about" class="hover:text-cyan-400 transition">About</a>
+                <a href="#skills" class="hover:text-cyan-400 transition">Skills</a>
+                <a href="#projects" class="hover:text-cyan-400 transition">Projects</a>
+                <a href="#certifications" class="hover:text-cyan-400 transition">Certifications</a>
+                <a href="#education" class="hover:text-cyan-400 transition">Education</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center pt-20 px-6 relative overflow-hidden">
+        <div class="absolute w-96 h-96 bg-blue-600/10 rounded-full blur-3xl -top-20 -left-20 pointer-events-none"></div>
+        <div class="absolute w-96 h-96 bg-cyan-600/10 rounded-full blur-3xl -bottom-20 -right-20 pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto text-center z-10">
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-4">Hi, I'm <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Ashmit Bhardwaj</span></h1>
+            <p class="text-xl text-gray-400 mb-8">Computer Science & Engineering Student | Software & Web Developer</p>
+            <div class="flex justify-center gap-4 text-xl">
+                <a href="https://github.com/ashmit-bhardwaj06" target="_blank" class="w-12 h-12 rounded-full bg-cardBg border border-gray-800 flex items-center justify-center hover:border-cyan-400 hover:text-cyan-400 transition shadow-lg"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/ashmit-bhardwaj-041358380" target="_blank" class="w-12 h-12 rounded-full bg-cardBg border border-gray-800 flex items-center justify-center hover:border-cyan-400 hover:text-cyan-400 transition shadow-lg"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:ashmitbhardwaj06@gmail.com" class="w-12 h-12 rounded-full bg-cardBg border border-gray-800 flex items-center justify-center hover:border-cyan-400 hover:text-cyan-400 transition shadow-lg"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 max-w-4xl mx-auto">
+        <div class="bg-cardBg border border-gray-800 rounded-2xl p-8 shadow-xl backdrop-blur-sm">
+            <h2 class="text-2xl font-bold mb-4 flex items-center gap-3 text-cyan-400"><i class="fas fa-user-astronaut"></i> Profile Summary</h2>
+            <p class="text-gray-300 leading-relaxed">
+                Computer Science and Engineering student with a strong interest in Python, software development, web technologies, and application development. Quick learner with good problem-solving and communication skills, focused on building practical projects and continuously improving technical skills.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6 max-w-4xl mx-auto">
+        <h2 class="text-2xl font-bold mb-8 flex items-center gap-3 text-cyan-400"><i class="fas fa-code"></i> Technical Stack & Skills</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-cardBg border border-gray-800 rounded-2xl p-6 shadow-xl">
+                <h3 class="text-lg font-semibold mb-4 text-blue-400">Languages & Web</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-gray-800 text-cyan-300 rounded-full text-sm border border-gray-700">Python</span>
+                    <span class="px-3 py-1 bg-gray-800 text-cyan-300 rounded-full text-sm border border-gray-700">C++</span>
+                    <span class="px-3 py-1 bg-gray-800 text-cyan-300 rounded-full text-sm border border-gray-700">C</span>
+                    <span class="px-3 py-1 bg-gray-800 text-cyan-300 rounded-full text-sm border border-gray-700">JavaScript</span>
+                    <span class="px-3 py-1 bg-gray-800 text-cyan-300 rounded-full text-sm border border-gray-700">HTML/CSS</span>
+                </div>
+            </div>
+            <div class="bg-cardBg border border-gray-800 rounded-2xl p-6 shadow-xl">
+                <h3 class="text-lg font-semibold mb-4 text-blue-400">Frameworks & Tools</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-gray-800 text-cyan-300 rounded-full text-sm border border-gray-700">Flutter</span>
+                    <span class="px-3 py-1 bg-gray-800 text-cyan-300 rounded-full text-sm border border-gray-700">SQL</span>
+                    <span class="px-3 py-1 bg-gray-800 text-cyan-300 rounded-full text-sm border border-gray-700">Git & GitHub</span>
+                    <span class="px-3 py-1 bg-gray-800 text-cyan-300 rounded-full text-sm border border-gray-700">VS Code</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-6 max-w-4xl mx-auto">
+        <h2 class="text-2xl font-bold mb-8 flex items-center gap-3 text-cyan-400"><i class="fas fa-laptop-code"></i> Featured Project</h2>
+        <div class="bg-cardBg border border-gray-800 rounded-2xl p-6 shadow-xl">
+            <h3 class="text-xl font-bold text-white mb-2">Footstep Electricity Generator <span class="text-sm font-normal text-gray-400">(Academic Project)</span></h3>
+            <p class="text-gray-300 mb-4">Developed a prototype to generate electrical energy from footsteps using piezoelectric elements. Integrated piezoelectric sensors with an Arduino-based circuit to detect and convert mechanical pressure into electrical energy. Tested the prototype to demonstrate energy harvesting from human movement.</p>
+            <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 bg-blue-950 text-blue-300 rounded text-xs border border-blue-800">Arduino</span>
+                <span class="px-2.5 py-1 bg-blue-950 text-blue-300 rounded text-xs border border-blue-800">Piezoelectric Sensors</span>
+                <span class="px-2.5 py-1 bg-blue-950 text-blue-300 rounded text-xs border border-blue-800">C/C++</span>
+                <span class="px-2.5 py-1 bg-blue-950 text-blue-300 rounded text-xs border border-blue-800">Electronics</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="py-20 px-6 max-w-4xl mx-auto">
+        <h2 class="text-2xl font-bold mb-8 flex items-center gap-3 text-cyan-400"><i class="fas fa-certificate"></i> Certifications & Achievements</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-cardBg border border-gray-800 rounded-2xl p-6 shadow-xl">
+                <h3 class="font-bold text-lg text-white">Introduction to Artificial Intelligence</h3>
+                <p class="text-sm text-gray-400">Infosys Springboard (March 2026)</p>
+            </div>
+            <div class="bg-cardBg border border-gray-800 rounded-2xl p-6 shadow-xl">
+                <h3 class="font-bold text-lg text-white">Computer Programming (150 Hours)</h3>
+                <p class="text-sm text-gray-400">iamNeo, an NIIT Venture (Jan - May 2026)</p>
+            </div>
+            <div class="bg-cardBg border border-gray-800 rounded-2xl p-6 shadow-xl">
+                <h3 class="font-bold text-lg text-white">Python Skill Up</h3>
+                <p class="text-sm text-gray-400">GeeksforGeeks / Tech Veda (Oct 2025)</p>
+            </div>
+            <div class="bg-cardBg border border-gray-800 rounded-2xl p-6 shadow-xl">
+                <h3 class="font-bold text-lg text-white">Effective Time Management</h3>
+                <p class="text-sm text-gray-400">Proctored Certification</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 px-6 max-w-4xl mx-auto">
+        <h2 class="text-2xl font-bold mb-8 flex items-center gap-3 text-cyan-400"><i class="fas fa-graduation-cap"></i> Education</h2>
+        <div class="space-y-6">
+            <div class="bg-cardBg border border-gray-800 rounded-2xl p-6 shadow-xl">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center">
+                    <div>
+                        <h3 class="font-bold text-lg text-white">Lovely Professional University</h3>
+                        <p class="text-sm text-gray-400">Bachelor of Technology in Computer Science and Engineering</p>
+                    </div>
+                    <span class="px-3 py-1 bg-cyan-950 text-cyan-300 rounded-full text-sm border border-cyan-800 mt-2 md:mt-0">CGPA: 8.00</span>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-cardBg border border-gray-800 rounded-2xl p-6 shadow-xl flex justify-between items-center">
+                    <div>
+                        <h3 class="font-bold text-white mb-1">Higher Secondary Education (XII)</h3>
+                        <p class="text-sm text-gray-400">Growell School, Baraut</p>
+                    </div>
+                    <span class="px-3 py-1 bg-blue-950 text-blue-300 rounded-full text-sm border border-blue-800">75%</span>
+                </div>
+                <div class="bg-cardBg border border-gray-800 rounded-2xl p-6 shadow-xl flex justify-between items-center">
+                    <div>
+                        <h3 class="font-bold text-white mb-1">Secondary Education (X)</h3>
+                        <p class="text-sm text-gray-400">Growell School, Baraut</p>
+                    </div>
+                    <span class="px-3 py-1 bg-blue-950 text-blue-300 rounded-full text-sm border border-blue-800">88%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 py-8 text-center text-sm text-gray-500">
+        <p>&copy; 2026 Ashmit Bhardwaj. Built with High-Tech Minimalist Design.</p>
+    </footer>
+
+</body>
+</html>
